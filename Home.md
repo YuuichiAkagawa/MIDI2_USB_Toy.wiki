@@ -1,4 +1,4 @@
-# USB MIDI 2.0 (UMP) コントローラの開発に関する情報
+# MIDI 2.0(UMP)USBコントローラの開発に関する情報
 ## はじめに
 MIDI 2.0のうちUMPに対応するための情報です。MIDI-CIは扱いません。  
 2023年に改訂されたMIDI 2.0 Version 1.1仕様に基づきます。MIDI-CIのProtocol Negotiationが非推奨になったことでMIDI-CIの実装が必須でなくなり、MIDI 2.0対応することが可能となりました。(しかしながら、macOS 15.6はMIDI-CI Discoveryを要求する)
@@ -8,9 +8,24 @@ MIDI 2.0のうちUMPに対応するための情報です。MIDI-CIは扱いま�
 ## マイコンの状況
 tinyUSB + midi2-dev/tusb_ump + midi2-dev/AM_MIDI2.0Lib で開発可能です。本プロジェクトもこの構成で作られています。
 
+<img width="50%" alt="RPiPicoMIDI2" src="https://github.com/user-attachments/assets/c449dd4e-171f-4008-bebb-3e3d1ce59fa6" />
+
+
 ホスト側についてもUMPのみであれば、Arduino UNOR R3レベルでも実装は可能です。  
 [実験的な実装](https://x.com/YuuichiAkagawa/status/1957442936687464751)
 
+## USB MIDI 2.0
+### USB MIDI 1.0からの主な変更点
+- データ表現が、イベントパケット4バイトから4～16バイトに(UMPそのもの)
+- イベントパケット0バイト目のCable NumberやCINは廃止。
+- MIDI Jackの概念が廃止され、UMPのFunction Blockを表現するGroup Terminal Blockに置き換え
+- MIDI IN Jack/MIDI OUT Jack/MIDI Element Descriptor廃止
+- Group Terminal Block Descriptor追加
+
+### USBにおけるUMPのバイトオーダー
+UMPは32bit値であるが、バイトオーダーに関する取り決めはない。各処理系の都合の良い順で取り扱うことが可能であるが、
+図示するとMSBファースト(ビッグエンディアン)で表される。  
+一方、USB MIDI 2.0ではLSBファースト(リトルエンディアン)と定められている。
 
 ## 各デスクトップOSの状況
 - [macOS 15.6](OS_macOS_15_6)
@@ -24,6 +39,12 @@ tinyUSB + midi2-dev/tusb_ump + midi2-dev/AM_MIDI2.0Lib で開発可能です。�
   - [MIDI Capability Inquiry (MIDI-CI)](https://midi.org/midi-ci-specification/)
 - [USB Class Definition for MIDI Devices v2.0](https://www.usb.org/document-library/usb-class-definition-midi-devices-v20)
 - [atsushienoさんのMIDI2.0本](https://xamaritans.booth.pm/)
+
+- OS関連
+  - [CoreMIDI](https://developer.apple.com/documentation/coremidi?language=objc)
+  - [MIDI 2.0 on Linux](https://docs.kernel.org/sound/designs/midi-2.0.html)
+  - [Windows MIDI Services](https://github.com/microsoft/MIDI)
+
 - ライブラリなど
   - [midi2-dev/tusb_ump](https://github.com/midi2-dev/tusb_ump)
   - [midi2-dev/AM_MIDI2.0Lib](https://github.com/midi2-dev/AM_MIDI2.0Lib)
