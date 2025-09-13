@@ -32,10 +32,11 @@ Logic Pro上では16itや32bit値を見ることができなかったため、�
 https://gist.github.com/YuuichiAkagawa/976af2ac606cb73f0e5f63ba8fab4e92
 
 ## MIDI 1.0 - MIDI 2.0相互変換
-CoreMIDIが変換をしてくれる。MIDI 1.0キーボードを接続し、上記ダンププログラムを実行するとUMP(MIDI 2.0)を得ることができている。
+CoreMIDIが変換をしてくれる。  
+MIDI 1.0キーボードを接続し、上記ダンププログラムを実行するとUMP(MIDI 2.0)を得ることができている。
 
 <a href="https://github.com/user-attachments/assets/2ba19bbf-2df2-4262-b65c-592ef1e499c7" target="_blank"><img width="50%" alt="mac-midi2-rpipico-dump-m1" src="https://github.com/user-attachments/assets/2ba19bbf-2df2-4262-b65c-592ef1e499c7" /></a>
 
-また、MIDI 2.0非対応のAbleton Liveにて MIDI2.0専用コントローラからMIDI1.0メッセージを受信することができる。
+また、MIDI 2.0非対応のAbleton Live(12.2)にて MIDI2.0専用コントローラからMIDI1.0メッセージを受信できることを確認している。
 
 <a href="https://github.com/user-attachments/assets/5771d204-bc46-44de-932a-f9e543ff86fb" target="_blank"><img width="50%" alt="macOS-MIDI2-MIDI1-Convert" src="https://github.com/user-attachments/assets/5771d204-bc46-44de-932a-f9e543ff86fb" /></a>
