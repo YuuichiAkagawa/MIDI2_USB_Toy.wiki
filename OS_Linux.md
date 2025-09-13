@@ -6,7 +6,7 @@ Ubuntu 24.04には1.2.9がインストールされているため、ソースか
 カーネルレイヤではMIDI-CIに対応していないため、上位のアプリケーションで実装する必要がある。
 
 ### USBキャプチャ
-<img width="50%" alt="Linux MIDI2 USB Packet Capture" src="https://github.com/user-attachments/assets/524ab82c-5409-4d13-8797-8f27a4970eb1" />
+<a href="https://github.com/user-attachments/assets/524ab82c-5409-4d13-8797-8f27a4970eb1" target="_blank"><img width="50%" alt="Linux MIDI2 USB Packet Capture" src="https://github.com/user-attachments/assets/524ab82c-5409-4d13-8797-8f27a4970eb1" /></a>
 
 macOSやWindowsとは違い、Endpoint DiscoveryやFunction Block Discoveryのfilter flagを1ビットずつ立てて個別に要求を送信する。(macOSやWindowsは全ビット立てて1回ずつ送信)
 
@@ -157,4 +157,4 @@ Source  Group    Event                  Ch  Data
 ### MIDI 1.0 - MIDI 2.0相互変換
 ALSAが変換を行う。下記画像はaseqdumpの実行結果を比較したもの。  
 左がMIDI 2.0 UMP(-u 2), 中央(-u 1)と右(-u 0)がUMPをMIDI 1.0に変換して出力した結果。
-<img width="100%" alt="Linux-MIDI2-M1M2Conv" src="https://github.com/user-attachments/assets/474165f5-a885-460a-9864-447733afdbd2" />
+<a href="https://github.com/user-attachments/assets/474165f5-a885-460a-9864-447733afdbd2" target="_blank"><img width="100%" alt="Linux-MIDI2-M1M2Conv" src="https://github.com/user-attachments/assets/474165f5-a885-460a-9864-447733afdbd2" /></a>
