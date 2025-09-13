@@ -11,7 +11,7 @@ Stream Configuration Requestへの応答としてのStream Configuration Notific
 https://github.com/microsoft/MIDI/blob/6c657e055881e5ac4216d25cd0776e76485a4b2b/src/api/Service/Exe/MidiEndpointProtocolWorker.cpp#L952-L1020
 
 ## Windows Musician Settings
-MIDI Devices and Endpoints 一覧画面
+MIDI Devices and Endpoints 一覧画面 (Windows MIDI Services Preview 13時点)
 
 <a href="https://github.com/user-attachments/assets/3b02dc6d-a652-4cf5-be7c-a35864c419b5"><img width="50%" alt="Win11-MIDI2-settings" src="https://github.com/user-attachments/assets/3b02dc6d-a652-4cf5-be7c-a35864c419b5" /></a>
 
