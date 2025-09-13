@@ -16,15 +16,21 @@ tinyUSB + midi2-dev/tusb_ump + midi2-dev/AM_MIDI2.0Lib で開発可能です。�
 
 ## USB MIDI 2.0
 ### USB MIDI 1.0からの主な変更点
-- データ表現が、イベントパケット4バイトから4～16バイトに(UMPそのもの)
-- イベントパケット0バイト目のCable NumberやCINは廃止。
+#### ディスクリプタ
+- MIDI 1.0との互換性確保のため、Interface DescriptorにMIDI1.0用とMIDI2.0用の2つを格納。```bAlternateSetting```をMIDI 1.0が```0x00```(従来通り)、MIDI 2.0が```0x01```
+- MIDIStreaming Interface Header Descriptorの```bcdMSC```が```0x200```
+- MIDIStreaming Data Endpoint Descriptorの```bDescriptorSubType```が```MS_GENERAL_2_0(=0x02)```
 - MIDI Jackの概念が廃止され、UMPのFunction Blockを表現するGroup Terminal Blockに置き換え
-- MIDI IN Jack/MIDI OUT Jack/MIDI Element Descriptor廃止
+- Jack廃止に伴い、MIDI IN Jack/MIDI OUT Jack/MIDI Element Descriptor廃止
 - Group Terminal Block Descriptor追加
+- Endpointの```bmAttributes```がBulkだけでなくInterruptにも対応
+#### データ
+- データ表現が、イベントパケット4バイトから4～16バイトに(UMPそのもの)
+- イベントパケット0バイト目のCable NumberやCINは廃止
 
 ### USBにおけるUMPのバイトオーダー
 UMPは32bit値であるが、バイトオーダーに関する取り決めはない。各処理系の都合の良い順で取り扱うことが可能であるが、
-図示するとMSBファースト(ビッグエンディアン)で表される。  
+ドキュメント等ではMSBファースト(ビッグエンディアン)で表現される。  
 一方、USB MIDI 2.0ではLSBファースト(リトルエンディアン)と定められている。
 
 <a href="https://github.com/user-attachments/assets/0a7ec91c-0fd4-416f-87cd-27e85e742603" target="_blank"><img width="1534" alt="USBPacketM1vsM2" src="https://github.com/user-attachments/assets/0a7ec91c-0fd4-416f-87cd-27e85e742603" /></a>
