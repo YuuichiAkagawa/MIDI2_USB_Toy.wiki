@@ -29,3 +29,8 @@ MIDI 2.0の入力、出力ともに0であるが、コントローラ側からMI
 Logic Pro上では16itや32bit値を見ることができなかったため、上記画像ではUMPメッセージダンプするプログラムを作成してテストしている。  
 このプログラムのソースコードは下記gistに置いてある。  
 https://gist.github.com/YuuichiAkagawa/976af2ac606cb73f0e5f63ba8fab4e92
+
+### MIDI 1.0 - MIDI 2.0相互変換
+CoreMIDIが変換をしてくれる。MIDI 1.0キーボードを接続し、上記ダンププログラムを実行するとUMPを得ることができている。
+
+<a href="https://github.com/user-attachments/assets/2ba19bbf-2df2-4262-b65c-592ef1e499c7" target="_blank"><img width="50%" alt="mac-midi2-rpipico-dump-m1" src="https://github.com/user-attachments/assets/2ba19bbf-2df2-4262-b65c-592ef1e499c7" /></a>
