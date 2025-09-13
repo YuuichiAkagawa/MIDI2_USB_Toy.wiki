@@ -155,6 +155,22 @@ Source  Group    Event                  Ch  Data
 ```
 
 ## MIDI 1.0 - MIDI 2.0相互変換
-ALSAが変換を行う。下記画像はaseqdumpの実行結果を比較したもの。  
-左がMIDI 2.0 UMP(-u 2), 中央(-u 1)と右(-u 0)がUMPをMIDI 1.0に変換して出力した結果。
+ALSAが変換を行う。下記画像はaseqdumpの実行結果を比較したもの。それぞれ -u 2, -u 1, -u 0オプションで実行。  
+左がUMP(MIDI2.0)、 中央がUMP(MIDI2.0)、右がMIDI1.0。
 <a href="https://github.com/user-attachments/assets/474165f5-a885-460a-9864-447733afdbd2" target="_blank"><img width="100%" alt="Linux-MIDI2-M1M2Conv" src="https://github.com/user-attachments/assets/474165f5-a885-460a-9864-447733afdbd2" /></a>
+
+MIDI 1.0機器を接続しても同様の結果が得られる。下記はnanoKEY Studioでの実行結果。
+```
+$ aconnect -l
+client 0: 'System' [type=カーネル]
+    0 'Timer           '
+        接続先: 142:0
+    1 'Announce        '
+        接続先: 142:0
+client 14: 'Midi Through' [type=カーネル]
+    0 'Midi Through Port-0'
+client 24: 'nanoKEY Studio' [type=カーネル,card=2]
+    0 'nanoKEY Studio nanoKEY Studio _'
+```
+
+<a href="https://github.com/user-attachments/assets/72248f27-8c90-41ff-bc45-fdc70107b6d2" target="_link"><img width="100%" alt="Linux-MIDI1-M1M2Conv" src="https://github.com/user-attachments/assets/72248f27-8c90-41ff-bc45-fdc70107b6d2" /></a>
