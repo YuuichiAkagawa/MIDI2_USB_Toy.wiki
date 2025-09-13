@@ -1,16 +1,16 @@
-## Linux
+# Linux
 Kernel 6.5より対応。コンパイルオプションで有効化する必要があるが、Ubuntu 24.04は対応済み。 
 ALSA 1.2.10以降がMIDI 2.0対応(alsa-tools)。  
 Ubuntu 24.04には1.2.9がインストールされているため、ソースからビルドする必要あり。
 
 カーネルレイヤではMIDI-CIに対応していないため、上位のアプリケーションで実装する必要がある。
 
-### USBキャプチャ
+## USBキャプチャ
 <a href="https://github.com/user-attachments/assets/524ab82c-5409-4d13-8797-8f27a4970eb1" target="_blank"><img width="50%" alt="Linux MIDI2 USB Packet Capture" src="https://github.com/user-attachments/assets/524ab82c-5409-4d13-8797-8f27a4970eb1" /></a>
 
 macOSやWindowsとは違い、Endpoint DiscoveryやFunction Block Discoveryのfilter flagを1ビットずつ立てて個別に要求を送信する。(macOSやWindowsは全ビット立てて1回ずつ送信)
 
-### Ubuntu 24.04
+## Ubuntu 24.04
 デフォルトでMIDI2有効、ALSA 1.2.9がインストールされているため、別途ソースからビルドする必要あり。  
 比較のために1.2.9と1.2.14(/opt/alsa/bin)両方の実行結果を記載する。
 ```
@@ -108,7 +108,7 @@ Source  Group    Event                  Ch  Data
  24:1   Group  0, Control change          0, controller 31, value 0x7000000
  24:1   Group  0, Control change          0, controller 30, value 0x9000000
 ```
-### CentOS Stream 9
+## CentOS Stream 9
 5.14だがバックポートされているのか、デフォルトでMIDI2有効。ALSA 1.2.14がインストールされるため MIDI2.0利用可能。
 ```
 $ cat /etc/centos-release
@@ -154,7 +154,7 @@ Source  Group    Event                  Ch  Data
  24:1   Group  0, Control change          0, controller 31, value 0x2800000
 ```
 
-### MIDI 1.0 - MIDI 2.0相互変換
+## MIDI 1.0 - MIDI 2.0相互変換
 ALSAが変換を行う。下記画像はaseqdumpの実行結果を比較したもの。  
 左がMIDI 2.0 UMP(-u 2), 中央(-u 1)と右(-u 0)がUMPをMIDI 1.0に変換して出力した結果。
 <a href="https://github.com/user-attachments/assets/474165f5-a885-460a-9864-447733afdbd2" target="_blank"><img width="100%" alt="Linux-MIDI2-M1M2Conv" src="https://github.com/user-attachments/assets/474165f5-a885-460a-9864-447733afdbd2" /></a>
