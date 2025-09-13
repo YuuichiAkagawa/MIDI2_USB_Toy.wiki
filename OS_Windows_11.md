@@ -1,7 +1,7 @@
-## Windows 11
+# Windows 11
 2025/2より Windows 11 Insider Preview(Canary) + Windows MIDI Services(Preview)で利用可能。25H2に入るかは微妙。
 
-### USBキャプチャ
+## USBキャプチャ
 <a href="https://github.com/user-attachments/assets/19c1f23f-c942-43b3-a28e-1780d7aa2dec" target="_blank"><img width="50%" alt="Win11 MIDI2.0 USB Packet Capture" src="https://github.com/user-attachments/assets/19c1f23f-c942-43b3-a28e-1780d7aa2dec" /></a>
 
 MIDI 2.0仕様上明記されていないため正しい動作か判断できないが、Endpoint Discoveryに対してStream Configuraion Notification応答を受信するとWindows側からデバイス向けにStream Configuration Notificationが送られる。  
@@ -10,7 +10,7 @@ Stream Configuration Requestへの応答としてのStream Configuration Notific
 ソースコードを見ると、Endpoint DiscoveryとStream Configuration RequestとでStream Configuration Notificationの受信を区別していないためこのような動作になっているものと推測する。  
 https://github.com/microsoft/MIDI/blob/6c657e055881e5ac4216d25cd0776e76485a4b2b/src/api/Service/Exe/MidiEndpointProtocolWorker.cpp#L952-L1020
 
-### Windows Musician Settings
+## Windows Musician Settings
 MIDI Devices and Endpoints 一覧画面
 
 <a href="https://github.com/user-attachments/assets/3b02dc6d-a652-4cf5-be7c-a35864c419b5"><img width="50%" alt="Win11-MIDI2-settings" src="https://github.com/user-attachments/assets/3b02dc6d-a652-4cf5-be7c-a35864c419b5" /></a>
