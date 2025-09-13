@@ -18,3 +18,12 @@ MIDI Devices and Endpoints 一覧画面 (Windows MIDI Services Preview 13時点)
 MIDI Devices and Endpointsの詳細表示と"midi endpoint Monitor"によるUMPダンプ出力
 
 <a href="https://github.com/user-attachments/assets/f780fc3b-94ff-4141-a4b3-b1a278362650" target="_blank"><img width="50%" alt="Win11-MIDI2-settings-detail" src="https://github.com/user-attachments/assets/f780fc3b-94ff-4141-a4b3-b1a278362650" /></a>
+
+## MIDI 1.0 - MIDI 2.0相互変換
+midi1dumpコマンドでUMP(MIDI2.0)をMIDI1.0イベントパケットに変換されることが確認できる。
+
+<a href="https://github.com/user-attachments/assets/bfdfce61-2365-46b7-9476-6874793833da" target="_blank"><img width="50%" alt="Win11-MIDI2-1" src="https://github.com/user-attachments/assets/bfdfce61-2365-46b7-9476-6874793833da" /></a>
+
+MIDI1.0機器を接続し"midi endpoint Monitor"でUMPダンプするとUMP(MIDI1.0)が表示される。
+
+<a href="https://github.com/user-attachments/assets/e2abdcea-2660-4800-94a5-20e12ce8367e" target="_blank"><img width="50%" alt="Win11-MIDI1-UMP(1)" src="https://github.com/user-attachments/assets/e2abdcea-2660-4800-94a5-20e12ce8367e" /></a>
