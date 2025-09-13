@@ -27,7 +27,7 @@ UMPは32bit値であるが、バイトオーダーに関する取り決めはな
 図示するとMSBファースト(ビッグエンディアン)で表される。  
 一方、USB MIDI 2.0ではLSBファースト(リトルエンディアン)と定められている。
 
-<img width="1534" alt="USBPacketM1vsM2" src="https://github.com/user-attachments/assets/0a7ec91c-0fd4-416f-87cd-27e85e742603" />
+<a href="https://github.com/user-attachments/assets/0a7ec91c-0fd4-416f-87cd-27e85e742603" target="_blank"><img width="1534" alt="USBPacketM1vsM2" src="https://github.com/user-attachments/assets/0a7ec91c-0fd4-416f-87cd-27e85e742603" /></a>
 
 ## 各デスクトップOSの状況
 - [macOS 15.6](OS_macOS_15_6)
