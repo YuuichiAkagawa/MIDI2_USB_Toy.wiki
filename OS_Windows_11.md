@@ -1,5 +1,7 @@
 # Windows 11
-2025/2より Windows 11 Insider Preview(Canary) + Windows MIDI Services(Preview)で利用可能。25H2に入るかは微妙。
+2025/2より Windows 11 Insider Preview(Canary) + Windows MIDI Services(Preview)で利用可能。2026/2/20にRC2がリリース。  
+2026/2より 25H2向けにWindows UpdateでUSB MIDI 2.0ドライバと Windows MIDIサービスが順次展開開始。設定アプリ等は2026/2/11現在未配信。  
+[Windows MIDI Services is coming to Your PC!](https://microsoft.github.io/MIDI/)
 
 ## USBキャプチャ
 <a href="https://github.com/user-attachments/assets/19c1f23f-c942-43b3-a28e-1780d7aa2dec" target="_blank"><img width="50%" alt="Win11 MIDI2.0 USB Packet Capture" src="https://github.com/user-attachments/assets/19c1f23f-c942-43b3-a28e-1780d7aa2dec" /></a>
